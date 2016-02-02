@@ -1,4 +1,5 @@
 * [Home](https://github.com/khasang-incubator/Android-20160131/wiki)
+* [План занятий] ()
 * [Состав Команды](https://github.com/khasang-incubator/Android-20160131/wiki/Состав-команды)
 * [User Stories](https://github.com/khasang-incubator/Android-20160131/wiki/User-Stories)
 * Отчеты
