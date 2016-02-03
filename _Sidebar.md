@@ -5,4 +5,3 @@
 * Отчеты
     * [31-01-2016](https://github.com/khasang-incubator/Android-20160131/wiki/31-01-2016)
     * [02-02-2016](https://github.com/khasang-incubator/Android-20160131/wiki/02-02-2016)
-* [Полезные ссылки](https://github.com/khasang-incubator/Android-20160131/wiki/Полезные-ссылки)
